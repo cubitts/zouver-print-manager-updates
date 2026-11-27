@@ -1,11 +1,11 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.5",
+  "notes": "SQLite con retencion de datos, reimpresion local y mejoras de estado USB.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/cubitts/zouver-print-manager-updates/releases/download/v1.1.3/Zouver-Print-Manager-1.1.3-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTVRPYWwwcG9SUkVKZHNqOGp4RXpiSVRJS0tqbWkxTWx3Ull4MlpDQURyMDVtSDRzcmdnZVJjaFVKWGx1dkZldW1RZGRwSEtldlI5YXVBZzFGd2JPdzRNY2d2anBEU2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzU1NzY4CWZpbGU6Wm91dmVyIFByaW50IE1hbmFnZXJfMS4xLjNfeDY0LXNldHVwLmV4ZQpLa3hqRFZhNGh2enY4Z1JHNTErUkwxOGt0b0I4cnQ0Rkc4TDFnN3R3TU53OG9EK1gweUMvcGdMcHRGVjIvVVljUUZKZzNrM3laVDFTZTFhNmRPZElBZz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTVRPYWwwcG9SUkpucUhTeTduQzFlVzFsdUtTaTZNc3JCai9vcjlGRmI5ZVkrWmI2OEdPblZ0UnJXUnQrRkFtU0FPVGFTUHhWQnVIZWZjWlBESDdFNEZabnU2T2tqWndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzk4NDY4CWZpbGU6Wm91dmVyIFByaW50IE1hbmFnZXJfMS4xLjVfeDY0LXNldHVwLmV4ZQpvZjFwUVBFdVNCSDQvQzg0ajNpbGpmNVhxMDM2ZHNka3RXWXhEZHdKaDRoSi90QjZ5ZlprQ1paWHJDR3RsT0tRR3JSbUg1UldxdU80eUxNYUJCVytEUT09Cg==",
+      "url": "https://github.com/cubitts/zouver-print-manager-updates/releases/download/v1.1.5/Zouver-Print-Manager-1.1.5-x64-setup.exe"
     }
   },
-  "notes": "Mejora la impresión USB, corrige el cierre del daemon e incorpora un instalador de Windows por usuario.",
-  "pub_date": "2026-11-27T05:03:00.7412763+00:00"
+  "pub_date": "2026-11-27T16:54:42.3215293+00:00"
 }
