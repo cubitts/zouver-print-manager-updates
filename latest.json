@@ -1,11 +1,11 @@
 {
-  "notes": "Corrige la firma versionada de las actualizaciones de Windows.",
-  "pub_date": "2026-11-27T17:20:42.3589108+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/cubitts/zouver-print-manager-updates/releases/download/v1.1.6/Zouver-Print-Manager-1.1.6-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTVRPYWwwcG9SUkVaeVU4dm0vZ1JyKzlnOHdJdFBXYlJaSWV1M1FtMm5BR3QyYk84ZXlwVjFrOTczVStpemFyRVhQdFBBc0xtREFxTHdobkRYMGJjekVpdllxcFZPbHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODAwMDI4CWZpbGU6Wm91dmVyIFByaW50IE1hbmFnZXJfMS4xLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS42ClhHZFlVM0tScndJbERFVThZU3gvcVlRYjgvbnovR3RienV5dGFHa1o5aHY2VmUzc003Snc1MWZmU0l2cmdrbVkvbU93bm45K0srVFN2TVowdyt6ekR3PT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTVRPYWwwcG9SUkJjcENDU3lUeUZjVGpLS2NZWCsxY0pBUUMzazRUSzFpL0ZYMXRFdWpLaTFRdmZFU2hvbUUvY2tvUGltazM1dW5aSWZicWJLNUtLNGppam9nNUt4MWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgxMTAxCWZpbGU6aW5zdGFsbGVyLmV4ZQl2ZXJzaW9uOjEuMS4xMwo4ZXFBVFVhdkVaM2piVUh3MTVWMExSNk93T25uTXp3dzVmZmVhQVh2UFB1M0tJM1k2Y25TS2NyaGRrcmRZWEJqM2ZNdEtCMEd2a1l3WnVZME0zSFZBQT09Cg==",
+      "url": "https://github.com/cubitts/zouver-print-manager-updates/releases/download/v1.1.13/Zouver-Print-Manager-1.1.13-x64-setup.exe"
     }
   },
-  "version": "1.1.6"
+  "notes": "Zouver Print Manager 1.1.13\r\nMejora la configuración de impresoras, el tamaño de papel predefinido y la confirmación de eliminación.\r\n\r\nAñade fecha y hora a la bitácora y mejora los avisos, el selector de tema y el encabezado.",
+  "pub_date": "2026-12-03T06:58:57.6975562+00:00",
+  "version": "1.1.13"
 }
