@@ -1,11 +1,11 @@
 {
-  "notes": "Zouver Print Manager 1.1.14\r\nMejora el diagnóstico de impresoras y el control de tareas de tarjetas de recorrido.\r\n\r\nActualiza los diseños de etiquetas SKU y tarjetas, y la presentación de logs del sistema.",
-  "pub_date": "2026-12-04T04:49:36.0334740+00:00",
-  "version": "1.1.14",
+  "version": "1.1.15",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/cubitts/zouver-print-manager-updates/releases/download/v1.1.14/Zouver-Print-Manager-1.1.14-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTVRPYWwwcG9SUlBvUTR0cSt2M1dwKytQNlpYWFovZGZxamljWS9RQ2ZEUkIrdmRoQ2lkZElEVDVoTUFOc3FydnFQOFNvYUh3UENUd1dnbnU4WW5KaHA5NHE0ZnpMeWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU5NzQzCWZpbGU6aW5zdGFsbGVyLmV4ZQl2ZXJzaW9uOjEuMS4xNAppekZJMFdFRlVmcmRRRnlJOVd1R3lhYmZRa0VmVzV5U21Ma0R0SU9DS3ZaWFEzNERDNjVWQjRLZVBFWGU2R0ZNK0k4OU9vMk9BZ2dPbmhtcWJNNENCUT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTVRPYWwwcG9SUk0vQU11eXR4eVkrQ09Vd2czY2RtMVlZekFrMDdNTnR1VUluY05JZk9Ca2RBekFQVFM3QTRhdDlrQmRFRVhoZ2hUcmlwbk03QnhzZDcxcUh3REpBd3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUwMzIyCWZpbGU6aW5zdGFsbGVyLmV4ZQl2ZXJzaW9uOjEuMS4xNQpJTDBaRFlINk0xWGcxNVNSVjUxSE9LTGRYczZkWmRkYkxBclNBRllOOXp5VlVlSDRaK08xbmFQb3dSdDM0RGF5SWxtSjZnQlQ4dzlDUE9Qam56dnhDZz09Cg==",
+      "url": "https://github.com/cubitts/zouver-print-manager-updates/releases/download/v1.1.15/Zouver-Print-Manager-1.1.15-x64-setup.exe"
     }
-  }
+  },
+  "pub_date": "2026-12-05T05:59:50.9011027+00:00",
+  "notes": "Zouver Print Manager 1.1.15\r\nConserva el orden de impresion de SKU y actualiza el diseno de etiquetas. Incluye las tarjetas de recorrido en el historial local y registra sus envios. Los atributos recibidos se conservan sin filtrar NA, N/A o ND."
 }
