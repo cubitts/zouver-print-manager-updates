@@ -1,11 +1,11 @@
 {
-  "version": "1.1.15",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTVRPYWwwcG9SUk0vQU11eXR4eVkrQ09Vd2czY2RtMVlZekFrMDdNTnR1VUluY05JZk9Ca2RBekFQVFM3QTRhdDlrQmRFRVhoZ2hUcmlwbk03QnhzZDcxcUh3REpBd3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUwMzIyCWZpbGU6aW5zdGFsbGVyLmV4ZQl2ZXJzaW9uOjEuMS4xNQpJTDBaRFlINk0xWGcxNVNSVjUxSE9LTGRYczZkWmRkYkxBclNBRllOOXp5VlVlSDRaK08xbmFQb3dSdDM0RGF5SWxtSjZnQlQ4dzlDUE9Qam56dnhDZz09Cg==",
-      "url": "https://github.com/cubitts/zouver-print-manager-updates/releases/download/v1.1.15/Zouver-Print-Manager-1.1.15-x64-setup.exe"
+      "url": "https://github.com/cubitts/zouver-print-manager-updates/releases/download/v1.1.16/Zouver-Print-Manager-1.1.16-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTVRPYWwwcG9SUkMzVlY2REhFek51TTJhYTIvTksxaEliT1dxMy9vbEt5WmxhQlVzN2FKTlhheUl3ZWFrQkRiS2dWbXNtcGZ0Um1MTEE0TnZxaWVlNHM3c3JOdENPV2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgyMDE4CWZpbGU6aW5zdGFsbGVyLmV4ZQl2ZXJzaW9uOjEuMS4xNgp3ZHlHWEtieXE3cUljaXlHaW55RVdBZEprTUc1WVVpRGVWYm1UUk16TTBtQmh6TXBxaVNZSkdvcHUwREdVRkN3a2pJbWQ0VjllSXpjSmg5dFh4UEpCUT09Cg=="
     }
   },
-  "pub_date": "2026-12-05T05:59:50.9011027+00:00",
-  "notes": "Zouver Print Manager 1.1.15\r\nConserva el orden de impresion de SKU y actualiza el diseno de etiquetas. Incluye las tarjetas de recorrido en el historial local y registra sus envios. Los atributos recibidos se conservan sin filtrar NA, N/A o ND."
+  "pub_date": "2026-12-22T23:27:33.4886780+00:00",
+  "notes": "Release v1.1.16",
+  "version": "1.1.16"
 }
